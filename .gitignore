@@ -1,14 +1,17 @@
 # =====================================================================
-#  SECRETS — never commit these
+#  SECRETS - never commit these
 # =====================================================================
 secrets.h
 **/secrets.h
 tg_relay.ps1
 PROJECT_NOTES.md
 **/PROJECT_NOTES.md
+.env
+*.key
+*.pem
 
 # =====================================================================
-#  Personal media / photos — never commit these
+#  Personal media / photos / private documents - never commit these
 # =====================================================================
 *.mp3
 *.m4a
@@ -18,10 +21,16 @@ PROJECT_NOTES.md
 *.jpg
 *.jpeg
 *.png
+*.pdf
+*.zip
+*.7z
+*.rar
 
 # =====================================================================
-#  Arduino / build artifacts
+#  Binaries & build artifacts (source only in this repo)
 # =====================================================================
+*.exe
+*.dll
 *.o
 *.d
 *.elf
@@ -35,13 +44,29 @@ build/
 *build*/
 debug/
 **/debug/
+dist_build/
+dist_installer/
+__pycache__/
+*.pyc
+.pytest_cache/
 
 # =====================================================================
-#  OS / editor junk
+#  Local-only snapshots, experiments, logs and editor junk
 # =====================================================================
+*.log
+*.txt.log
+V2/
+V3/
+V6/
+fort/
+bt pro/
+NEW PROJ/
+ipod_project_lovyan_ui/
+songs download/
+ipod_project (1)/
 Thumbs.db
 desktop.ini
 ~$*
 *.tmp
-*.log
 node_modules/
+generate_pdf.py
